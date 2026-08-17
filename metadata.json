@@ -1,0 +1,6 @@
+{
+  "name": "Murzai Studio",
+  "description": "Kreate Vector Studio Pro — Professional vector design studio featuring multi-position dockable toolbar, Boolean shape combination (Unite, Subtract, Intersect, Exclude), Transform & Alignment subpanels, Stroke caps/joins/dash styling, Transparency blend modes, and Bézier vector path editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

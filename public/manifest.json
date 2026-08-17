@@ -1,0 +1,17 @@
+{
+  "short_name": "Murzai Studio",
+  "name": "Murzai Studio - Vector Design & Canvas",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#1E2026",
+  "theme_color": "#387BFA",
+  "display": "standalone",
+  "orientation": "any"
+}
